@@ -18,6 +18,7 @@ INSTALLED_APPS = [
     'tarifas',
     'registros',
     'usuarios',
+    'parkingapp',
 ]
 
 MIDDLEWARE = [
