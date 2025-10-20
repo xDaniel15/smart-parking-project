@@ -18,7 +18,7 @@ SmartParkingApp es una aplicación Django para la gestión digital de parqueader
 1. Crear y activar un entorno virtual
    ```bash
    python -m venv venv
-   source venv/bin/activate  # Windows: venv\Scripts\activate
+   Windows: venv\Scripts\activate
    ```
 2. Instalar dependencias
    ```bash
@@ -36,7 +36,5 @@ SmartParkingApp es una aplicación Django para la gestión digital de parqueader
    ```
 5. Acceder al admin: http://127.0.0.1:8000/admin
 
-## Notas
+## Nota
 - El proyecto usa SQLite por defecto (db.sqlite3).
-- Revisa `smartparking/settings.py` para cambiar configuraciones (SECRET_KEY, DEBUG, DATABASES).
-- Sube este repositorio a GitHub como entrega final y comparte el enlace con el docente.
