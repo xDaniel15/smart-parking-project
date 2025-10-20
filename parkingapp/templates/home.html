@@ -2,22 +2,33 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sistema de Parqueadero</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
-<body class="bg-light text-dark">
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="#">SmartParking</a>
-        </div>
-    </nav>
 
-    <div class="container mt-5">
-        <div class="text-center">
-            <h1>Bienvenido al Sistema de Parqueadero Inteligente</h1>
-            <p class="lead">Administra las entradas, salidas y tarifas de los vehículos.</p>
-            <a href="#" class="btn btn-primary mt-3">Registrar Vehículo</a>
-        </div>
-    </div>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>🚗 Sistema de Parqueadero Digital</h1>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Registrar Vehículo</a>
+            <a href="#">Ver Registros</a>
+            <a href="#">Salir</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Bienvenido al sistema</h2>
+            <p>Administra las entradas, salidas y pagos de vehículos fácilmente.</p>
+            <button>Registrar Nuevo Vehículo</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Smart Parking - Proyecto Final</p>
+    </footer>
 </body>
 </html>
