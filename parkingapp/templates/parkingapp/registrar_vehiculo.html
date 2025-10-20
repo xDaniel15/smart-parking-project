@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Vehículo</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>🚘 Registrar Vehículo</h1>
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="{% url 'lista_vehiculos' %}">Ver Vehículos</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Formulario de Registro</h2>
+        <form method="POST">
+            {% csrf_token %}
+            <label for="placa">Placa del vehículo:</label><br>
+            <input type="text" name="placa" required><br><br>
+
+            <label for="tipo">Tipo de vehículo:</label><br>
+            <select name="tipo" required>
+                <option value="Carro">Carro</option>
+                <option value="Moto">Moto</option>
+            </select><br><br>
+
+            <button type="submit">Registrar Vehículo</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 Smart Parking</p>
+    </footer>
+</body>
+</html>
